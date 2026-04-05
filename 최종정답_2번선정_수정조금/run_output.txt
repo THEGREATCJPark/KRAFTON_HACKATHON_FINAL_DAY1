@@ -1,0 +1,19 @@
+BattlePredict hackathon solve
+PC1-day correlation on known days: -0.965
+Hidden order 2-10 (block ids): [3, 8, 7, 5, 4, 2, 6, 9, 1]
+Hidden order 12-20 (block ids): [18, 15, 12, 17, 16, 19, 13, 11, 14]
+
+One-step rolling validation SAE mean/median/sum: 37.334 / 34.026 / 597.348
+Long-horizon SAE (train_end 11/16/18, mean): {'11': 182.86022083094616, '16': 150.8766766331083, '18': 127.22530845815653, 'mean_sae': 153.654068640737}
+
+user_0: 329.414321
+user_1: 344.833225
+user_2: 380.006346
+user_3: 434.962651
+user_4: 372.234927
+user_5: 550.899535
+user_6: 668.731550
+user_7: 689.314327
+user_8: 741.944946
+user_9: 1287.658172
+Total: 5800.000000

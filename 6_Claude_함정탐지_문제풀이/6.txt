@@ -1,0 +1,6 @@
+user_0:  652    user_5:  624
+user_1:  674    user_6:  510
+user_2:  730    user_7:  412
+user_3:  627    user_8:  555
+user_4:  501    user_9:  516
+합계: 5800
